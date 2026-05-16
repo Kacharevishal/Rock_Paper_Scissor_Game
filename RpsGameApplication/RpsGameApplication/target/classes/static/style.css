@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#141e30,#243b55);
+    color: white;
+}
+
+.hero-section,
+.center-box,
+.game-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.glass-card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.login-card {
+    width: 400px;
+    padding: 40px;
+}
+
+.game-card {
+    width: 800px;
+    padding: 50px;
+}
+.choice-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.choice-btn {
+    padding: 25px 40px;
+    border: none;
+    border-radius: 15px;
+    font-size: 24px;
+    background: linear-gradient(45deg,#ff9800,#ff5722);
+    color: white;
+    transition: 0.3s;
+}
+
+.choice-btn:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+#timer {
+    font-size: 50px;
+    font-weight: bold;
+    color: yellow;
+    margin-bottom: 30px;
+}
+
+.result-text {
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.navbar {
+    background: rgba(0,0,0,0.3);
+}
+
+.dark-mode {
+    background: #111;
+}
+
+@media(max-width:768px) {
+
+    .game-card {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .choice-btn {
+        width: 100%;
+    }
+}
